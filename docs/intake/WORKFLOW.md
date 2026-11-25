@@ -2,7 +2,7 @@
 
 2026-10-21 更新：每 5 天运行一次，每批不设数量上限；通过检查后自动同步至 GitHub 与在线网站。此安排替代此前“只建机制、手动启动”的约定。执行细则与运行条件见 [持续更新安排](UPDATE-POLICY.md)，机器可读策略见 [policy.json](policy.json)。
 
-当前正式目录 **296 项、30 类**，下一编号 **297**。执行时以源码和盘点脚本结果为准，不把这里的数字当成固定限额。本文件只维护本项目，不改全局记忆或个人剪辑 Skill。
+当前正式目录 **297 项、30 类**，下一编号 **298**。执行时以源码和盘点脚本结果为准，不把这里的数字当成固定限额。本文件只维护本项目，不改全局记忆或个人剪辑 Skill。
 
 ## 如何启动
 
@@ -69,3 +69,5 @@ node scripts/refresh-project-intro.mjs
 ## GitHub 动态展示的维护
 
 25 个不同编号的展示分配为首页总览 6 项、首页卡片 6 项、画廊 13 项，三处不重复。运行 `node scripts/check-readme-previews.mjs` 对实际文档引用与总览清单一起去重；生成脚本结束时也自动执行此检查。代表性循环位于 `docs/previews/`，编号和媒体规格见 `manifest.json`，画廊见 [GALLERY.md](../GALLERY.md)。修改画廊所选组件或默认样式时，运行 `node scripts/render-readme-previews.mjs` 重新生成并查看实际 GIF；只重新编码时使用 `--encode-only`。未涉及展示示例的新增无需重渲染全部画廊。动图由现有组件渲染，不另外实现演示动作；原 MP4 留在本地 proof/readme/，不随源码提交。发布后检查 GitHub 实际加载与播放，不能只检查 GIF 文件存在。
+
+297 的专项检查为 `node scripts/check-legend-stack.mjs`；完整视频与长标题、零值的减少动态效果帧由 `node scripts/render-legend-stack.mjs` 输出。每三个数据为一组，三个标签按系列顺序填写。

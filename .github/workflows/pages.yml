@@ -16,6 +16,7 @@ on:
       - 'scripts/check-direction-overlay.mjs'
       - 'scripts/check-scroll-header.mjs'
       - 'scripts/check-chart-window.mjs'
+      - 'scripts/check-legend-stack.mjs'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -43,6 +44,7 @@ jobs:
       - run: node scripts/check-direction-overlay.mjs
       - run: node scripts/check-scroll-header.mjs
       - run: node scripts/check-chart-window.mjs
+      - run: node scripts/check-legend-stack.mjs
       - run: npm run build
         env:
           DEPLOY_BASE: /bela-motion/

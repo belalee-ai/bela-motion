@@ -96,6 +96,20 @@
       "licenseUrl": "https://github.com/apache/echarts/blob/master/LICENSE",
       "notes": "实测拖动两端更换显示时间域，再整体平移同宽区间。主图横轴与数据重新映射，超过 248 范围刷选和 282 波形选区的高亮职责。已收录 296。",
       "code": "296"
+    },
+    {
+      "key": "legend-stack-filter",
+      "name": "图例筛选重组",
+      "collection": "数据",
+      "signature": "legend-toggle-stack-collapse-preserved-baseline",
+      "source": "https://echarts.apache.org/examples/en/editor.html?c=bar-stack",
+      "status": "accepted",
+      "author": "Apache ECharts",
+      "checkedAt": "2026-11-25",
+      "license": "已读取上游 Apache 2.0 许可；独立实现，未复制上游代码、字体、图片、音频或依赖。",
+      "licenseUrl": "https://github.com/apache/echarts/blob/master/LICENSE",
+      "notes": "实际操作原版 Email、Search Engine 图例；比对296项目录后，补充系列筛选、堆叠补位与总计联动。297已通过真实网页按钮/键盘/390px、空选与数据输入、减少动态效果、完整8秒Remotion视频及对应实帧检查。触屏注入不受本轮浏览器支持，未声称实测触屏手势。详见UPDATES.md。",
+      "code": "297"
     }
   ]
 }

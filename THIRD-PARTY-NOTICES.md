@@ -177,3 +177,7 @@ DIA原站对其工具及输出规定个人探索和教学用途。本批仅链�
 ## 2026-11-15 · 296 图表区间缩放
 
 296「图表区间缩放」独立实现概览与主图联动。样本数据由本项目编写，图表直接绘制，文字使用系统 Arial。参考了 Apache ECharts 的区间拖动和缩放交互，未采用上游代码、字体、图片、音频或依赖。[官方演示](https://echarts.apache.org/examples/en/editor.html?c=area-simple) · [Apache 2.0 许可](https://github.com/apache/echarts/blob/master/LICENSE)
+
+## 2026-11-25 · 297 图例筛选重组
+
+参考 [Apache ECharts 官方堆叠柱状图 Demo](https://echarts.apache.org/examples/en/editor.html?c=bar-stack) 的图例筛选行为，实际点击 Email 和 Search Engine 图例，确认系列退出与堆叠补位。读取了上游 [Apache 2.0 许可全文](https://github.com/apache/echarts/blob/master/LICENSE)。本项由本项目独立编写纯帧函数、React 按钮和 SVG，不采用 ECharts 代码或运行依赖。示例数据自行编写，使用系统 Arial 字族，没有新增字体文件、图片或音频；音效沿用已合成素材。

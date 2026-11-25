@@ -1,6 +1,6 @@
 # Bela Motion 动效目录
 
-2026-11-15：当前目录 296 项、30 个动作分类，包含可预览的帧驱动实现与简短提示词。source 链接用于参考溯源，不是下载上游原版。来源与许可见 THIRD-PARTY-NOTICES.md；验证范围见 docs/RELEASE-CHECK.md。
+2026-11-25：当前目录 297 项、30 个动作分类，包含可预览的帧驱动实现与简短提示词。source 链接用于参考溯源，不是下载上游原版。来源与许可见 THIRD-PARTY-NOTICES.md；验证范围见 docs/RELEASE-CHECK.md。
 
 | 编号 | ID | 名称 | 分类 | 一句话提示词 | 参考 |
 |---|---|---|---|---|---|
@@ -412,3 +412,11 @@
 | 编号 | 名称 | 分类 | 一句话提示词 | 参考 |
 | --- | --- | --- | --- | --- |
 | 296 | 图表区间缩放 | 数据 / 图表演化 | 拖动概览图两端缩放区间，拖动中间平移。主图重新铺开选中的数据，时间标记随之更新。 | [官方 Demo](https://echarts.apache.org/examples/en/editor.html?c=area-simple) |
+
+## 2026-11-25 持续补充
+
+| 编号 | 名称 | 分类 | 一句话提示词 | 参考 |
+| --- | --- | --- | --- | --- |
+| 297 | 图例筛选重组 | 数据 / 图表演化 | 点击图例隐藏或恢复系列，对应柱段连续收拢，其余堆叠下移补位，分组数值与总计同步变化，零基线保持固定。 | [官方 Demo](https://echarts.apache.org/examples/en/editor.html?c=bar-stack) |
+
+组件为 `Demo297`，源码在 `src/intake-studies/LegendStack.tsx` 与 `legend-stack.js`。支持自动演示、真实图例按钮、键盘 Space / Enter、Escape 恢复、标题、系列名称、1–6 组非负数据、底色、强调色和速度。网站与 Remotion 使用同一堆叠绘制与按帧状态。

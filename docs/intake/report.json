@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-15T10:11:20.822Z",
+  "generatedAt": "2026-11-25T10:14:39.802Z",
   "schedule": "codex-desktop-heartbeat",
   "schedulePolicy": {
     "provider": "codex-desktop-heartbeat",
@@ -11,9 +11,9 @@
   "quantityLimit": null,
   "minimumAccepted": 0,
   "publishMode": "auto-publish",
-  "implemented": 296,
+  "implemented": 297,
   "categories": 30,
-  "nextCode": "297",
+  "nextCode": "298",
   "candidates": [
     {
       "key": "adaptive-caret-height",
@@ -34,7 +34,8 @@
     "magnetic-grid-detail",
     "direction-aware-overlay",
     "scroll-direction-header",
-    "chart-window-zoom"
+    "chart-window-zoom",
+    "legend-stack-filter"
   ],
   "counts": {
     "discovered": 1

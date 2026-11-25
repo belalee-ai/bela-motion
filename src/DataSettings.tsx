@@ -9,6 +9,6 @@ export const DataSettings:React.FC<{value:DemoProps;onChange:(p:DemoProps)=>void
  <label>数据数值<input aria-label="数据数值" value={numbers} onChange={e=>setNumbers(e.target.value)}/></label>
  {!['count','milestone'].includes(dataKind(value.demo))&&<label>数据标签<input aria-label="数据标签" value={labels} onChange={e=>setLabels(e.target.value)} maxLength={150}/></label>}
  {dataKind(value.demo)==='milestone'&&<label>阶段名称<input aria-label="阶段名称" value={labels} onChange={e=>setLabels(e.target.value)} maxLength={80}/></label>}
- <button type="submit">应用数据</button><span>{value.demo==='demo-waterfall'?'首项是起始值，后续是增减量；最后的总计自动计算。':value.demo==='demo-milestone'?'填写0至100的进度。':'多个数值或标签用逗号分隔。'}</span>{error&&<p role="alert">{error}</p>}
+ <button type="submit">应用数据</button><span>{value.demo==='demo-legend-stack'?'每三个数值为一周，按系列顺序填写；标签填写三个系列名称。':value.demo==='demo-waterfall'?'首项是起始值，后续是增减量；最后的总计自动计算。':value.demo==='demo-milestone'?'填写0至100的进度。':'多个数值或标签用逗号分隔。'}</span>{error&&<p role="alert">{error}</p>}
  </form>;
 };
