@@ -5,7 +5,7 @@ Bela Motion 的自有代码与文档按根目录 MIT 许可提供。第三方内
 | 内容 | 适用说明 |
 | --- | --- |
 | 改写的 Remotion Scenes 示例 | MIT，原版权声明和完整许可保留在 THIRD-PARTY-NOTICES.md |
-| 中文预览字体 | SIL OFL 1.1；字体文件和对应许可在 public/fonts/ |
+| 中文预览字体 | SIL OFL 1.1，字体来自 CDN，许可和 SHA-256 清单保留在 public/fonts/ |
 | 创意字体子集 | Roboto Flex、Bungee、Shrikhand；许可与文件清单在 public/type-studies/fonts/ |
 | 建筑摄影 | Pexels / Unsplash 各自许可；作品、摄影师、下载地址和文件哈希在 public/demo-photos/manifest.json 的 photos 中 |
 | 建筑示意插画、音效 | 本项目生成源分别在 scripts/create-coverage-art.mjs、scripts/create-demo-art.mjs 与 scripts/create-sounds.py |

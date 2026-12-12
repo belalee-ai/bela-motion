@@ -1,19 +1,25 @@
 import {defineConfig} from 'vite';
-import {rmSync} from 'node:fs';
-import {resolve} from 'node:path';
+import {cpSync} from 'node:fs';
+import {relative,resolve,sep} from 'node:path';
 
-// GitHub Pages uses /bela-motion/; local development stays at /.
+// GitHub Pages uses /bela-motion/; Workers and local development use /.
 export default defineConfig({
  base: process.env.DEPLOY_BASE || '/',
+ build: {copyPublicDir:false},
  plugins: [{
-  name: 'exclude-unused-private-assets',
+  name: 'publish-web-assets',
   writeBundle(options) {
-   const output=resolve(options.dir || 'dist');
-   // These files can remain in the local archive, but never in a web deployment.
-   for (const file of ['type-studies/portrait-cutout.webp','type-studies/portrait-demo.png',
-    'demo-photos/mountains.jpg','demo-photos/forest.jpg','demo-photos/coast.jpg']) {
-    rmSync(resolve(output,file),{force:true});
-   }
+   const input=resolve('public');
+   // Local render inputs, historical photographs and portraits stay private.
+   // Copy the license and source manifests alongside the small web assets.
+   cpSync(input,resolve(options.dir || 'dist'),{
+    recursive:true,
+    filter(source){
+     const file=relative(input,source).split(sep).join('/');
+     return !/^(?:demo-photos\/.*\.jpg|fonts\/.*\.ttf|type-studies\/(?:portrait-cutout\.webp|portrait-demo\.png))$/i.test(file);
+    },
+   });
+   cpSync('docs/images/site-preview.png',resolve(options.dir || 'dist','site-preview.png'));
   },
  }],
 });

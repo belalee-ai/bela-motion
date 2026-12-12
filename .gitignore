@@ -15,3 +15,9 @@ docs/type-studies/portrait-source.md
 public/demo-photos/mountains.jpg
 public/demo-photos/forest.jpg
 public/demo-photos/coast.jpg
+
+# CDN-backed originals. npm run assets:restore can restore local render inputs.
+/public/fonts/*.ttf
+/public/demo-photos/architecture-*.jpg
+/docs/previews/*.gif
+.wrangler/

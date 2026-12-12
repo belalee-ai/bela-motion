@@ -71,7 +71,14 @@ const App=()=>{
  useEffect(()=>{if(promptCopy.message!=='已复制')return;const timer=window.setTimeout(()=>setPromptCopy({id:'',message:''}),2600);return()=>window.clearTimeout(timer);},[promptCopy]);
  useEffect(()=>{if(!animateCategory.current)return;animateCategory.current=false;if(reduceMotion)return;const animation=galleryRef.current?.animate([{opacity:.65,transform:'translateY(4px)'},{opacity:1,transform:'translateY(0)'}],{duration:180,easing:'cubic-bezier(0.23,1,0.32,1)'});return()=>animation?.cancel();},[category,reduceMotion]);
  useEffect(()=>{const media=window.matchMedia('(prefers-reduced-motion: reduce)');const changed=()=>setReduceMotion(media.matches);media.addEventListener('change',changed);return()=>media.removeEventListener('change',changed);},[]);
- useEffect(()=>{loadPreviewFonts().then(()=>setReady(true)).catch(()=>setFontError('字体加载失败，请刷新页面。'));},[]);
+ useEffect(()=>{
+  // Show the demos immediately on a slow connection and swap in the face when ready.
+  const timer=window.setTimeout(()=>setReady(true),250);
+  loadPreviewFonts().catch(()=>{
+   if(!fontRequest.current)setFontError('默认字体未载入，暂用系统字体。');
+  }).finally(()=>{window.clearTimeout(timer);setReady(true);});
+  return()=>window.clearTimeout(timer);
+ },[]);
  const update=(values:Partial<MotionProps>)=>{setProps(p=>({...p,...values}));};
  useEffect(()=>{if(ready)Object.entries(refs.current).forEach(([id,p])=>{if(!p)return;const playing=p.isPlaying(),inView=visible.current.has(id),study=studyById(id),fps=study||demoById(id)?60:previewFps(id);p.seekTo(reduceMotion||inView&&!playing?(demoById(id)?demoStillFrame(demoProps(id),fps):study?studyStillFrame(studyProps(id),fps):previewStillFrame({...props,effect:id},fps)):0);if(!reduceMotion&&inView&&playing)p.play();else p.pause();});},[props,ready,reduceMotion]);
  useEffect(()=>{if(!ready)return;Object.entries(refs.current).forEach(([id,player])=>{if(!player||!studyById(id))return;const playing=player.isPlaying(),inView=visible.current.has(id);player.seekTo(reduceMotion||inView&&!playing?studyStillFrame(studyProps(id),60):0);if(playing&&inView&&!reduceMotion)player.play();else player.pause();});},[studyConfigs]);

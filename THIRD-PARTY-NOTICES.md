@@ -46,7 +46,7 @@ SOFTWARE.
 
 ## 2026-10-15新增预览字体
 
-新增字体原文件保持字形与字符集完整，未安装到系统；由本地网站按选择加载，不依赖运行时外链。文件来源、版本、字节数和SHA-256记录在public/fonts/FONT-SOURCES.json。
+新增字体原文件保持字形与字符集完整，未安装到系统；网页按选择从 CDN 加载，本地渲染可运行 `npm run assets:restore` 下载并校验。文件来源、版本、字节数和SHA-256记录在public/fonts/FONT-SOURCES.json。
 
 - 寒蝉全圆体 3.0：https://github.com/Warren2060/ChillRound；SIL OFL 1.1。许可：public/fonts/ChillRoundF-OFL.txt。
 - 小赖手写体 3.126：https://github.com/lxgw/kose-font；SIL OFL 1.1。许可：public/fonts/Xiaolai-OFL.txt。

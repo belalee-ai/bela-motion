@@ -1,14 +1,20 @@
 import {MotionSound,type SoundProps} from './MotionSound';
 import React,{useEffect,useState} from 'react';
-import {delayRender,continueRender,cancelRender,useCurrentFrame,useVideoConfig,spring,Interactive,type InteractivitySchema} from 'remotion';
+import {delayRender,continueRender,cancelRender,getRemotionEnvironment,useCurrentFrame,useVideoConfig,spring,Interactive,type InteractivitySchema} from 'remotion';
 import {TextVisual} from './TextVisual.jsx';
 export type MotionProps=SoundProps&{text:string;englishText:string;bilingual:boolean;impact:number;effect:string;color:string;accent:string;background:string;transparentBackground:boolean;fontFamily:string;fontSize:number;speed:number;startSeconds:number;scatter:number;seed:number;lightOnDark?:boolean;lightColor?:string;markerColor?:string;karaokeColor?:string;alternateText?:string;englishAlternateText?:string;style?:React.CSSProperties};
 import {loadPreviewFonts} from './fonts';
 export {loadPreviewFonts} from './fonts';
 const Inner:React.FC<MotionProps>=({style,...props})=>{
  const frame=useCurrentFrame(),{fps,durationInFrames}=useVideoConfig();
- const [handle]=useState(()=>delayRender('Loading bundled Chinese fonts'));
- useEffect(()=>{loadPreviewFonts(props.fontFamily).then(()=>continueRender(handle)).catch(cancelRender);},[handle,props.fontFamily]);
+ const [handle]=useState(()=>delayRender('Loading Chinese fonts'));
+ useEffect(()=>{
+  loadPreviewFonts(props.fontFamily).then(()=>continueRender(handle)).catch(error=>{
+   // A web preview can use system fonts. An export must use the chosen face.
+   if(getRemotionEnvironment().isPlayer)continueRender(handle);
+   else cancelRender(error);
+  });
+ },[handle,props.fontFamily]);
  return <Interactive.Div name="文字动效" style={{position:'absolute',inset:0,...style}}><TextVisual props={props} frame={frame} fps={fps} durationInFrames={durationInFrames} spring={spring}/><MotionSound id={props.effect} settings={props} soundPreset={props.soundPreset} soundVolume={props.soundVolume}/></Interactive.Div>;
 };
 const schema={

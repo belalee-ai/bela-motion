@@ -1,6 +1,6 @@
 # Bela Motion · 动态画廊
 
-[打开在线动效库 ↗](https://belalee-ai.github.io/bela-motion/) · [返回首页](../README.md) · [001–293 完整目录](../CATALOG.md)
+[打开在线动效库 ↗](https://motion-demo.belaleeai.com/) · [返回首页](../README.md) · [001–297 完整目录](../CATALOG.md)
 
 这一组选择了 **25 个不同编号、不含图片展示的动效**：首页总览 6 个、首页卡片 6 个，本页再展示另外 13 个，三处互不重复。它们的区别来自动作机制，涵盖文字、几何、布局、控件、图表和声音。
 
@@ -10,29 +10,29 @@
 
 | 007 · 散字归位 | 032 · 字母重组 |
 | --- | --- |
-| ![007 散字归位完整动图](previews/gather.gif) | ![032 字母重组完整动图](previews/letters.gif) |
+| ![007 散字归位完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/gather.gif) | ![032 字母重组完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/letters.gif) |
 | 蓝色文字从不同位置和角度聚拢，拼成完整句子。 | 字母在横排、竖排、两行和大小混排之间错拍移动。 |
 
 | 063 · 细胞切割字 | 105 · 标点变奏 |
 | --- | --- |
-| ![063 细胞切割字完整动图](previews/cells.gif) | ![105 标点变奏完整动图](previews/punctuation.gif) |
+| ![063 细胞切割字完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/cells.gif) | ![105 标点变奏完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/punctuation.gif) |
 | 字内细胞分裂、舒展并合拢，切口持续迁移。 | 圆点、冒号、问号与感叹号以笔画变形连续接续。 |
 
 | 110 · 笔迹显字 | 113 · 字内流动 |
 | --- | --- |
-| ![110 笔迹显字完整动图](previews/handwriting.gif) | ![113 字内流动完整动图](previews/countermask.gif) |
+| ![110 笔迹显字完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/handwriting.gif) | ![113 字内流动完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/countermask.gif) |
 | 绿色细线跟着笔头连续转折，逐笔描成字形。 | 蓝色圆点、条带和圆弧在固定字形内部穿行。 |
 
 ## 图形、布局与操作
 
 | 123 · 花瓣开合 | 052 · 网格重排 |
 | --- | --- |
-| ![123 花瓣开合完整动图](previews/petals.gif) | ![052 网格重排完整动图](previews/reorder.gif) |
+| ![123 花瓣开合完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/petals.gif) | ![052 网格重排完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/reorder.gif) |
 | 陶橙色花瓣绕中心错拍展开，轻旋后合拢。 | 卡片抬起、沿弧线换位，行列与顺序一起重组。 |
 
 | 140 · 验证码输入 | 146 · 拖动重排 |
 | --- | --- |
-| ![140 验证码输入完整动图](previews/otp.gif) | ![146 拖动重排完整动图](previews/sort.gif) |
+| ![140 验证码输入完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/otp.gif) | ![146 拖动重排完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/sort.gif) |
 | 数字逐格进入，蓝色焦点依次迁移，完成后显示确认。 | 暖色卡片被抓起，邻项让位，松手后落到新的行位。 |
 
 ## 图表与声音
@@ -41,7 +41,7 @@
 
 | 076 · 环图展开 | 151 · 频数分箱 | 157 · 百格填充 |
 | --- | --- | --- |
-| ![076 环图展开完整动图](previews/donut.gif) | ![151 频数分箱完整动图](previews/histogram.gif) | ![157 百格填充完整动图](previews/waffle.gif) |
+| ![076 环图展开完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/donut.gif) | ![151 频数分箱完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/histogram.gif) | ![157 百格填充完整动图](https://cdn.belaleeai.com/bela-motion/docs/previews/waffle.gif) |
 | 珊瑚色环段按占比生长，数字与弧长同步。 | 紫色样本逐颗落入区间，柱高按真实频数累加。 | 绿色单元按占比成组点亮，已亮格数与数值一致。 |
 
 ## 带到自己的项目

@@ -1,98 +1,62 @@
 <div align="center">
 
-# Bela Motion
+<a href="https://motion-demo.belaleeai.com/"><img src="docs/images/bela-motion.webp" width="100%" alt="Bela Motion 动效库，点开在线预览"></a>
 
-**先看见动作，再把想法说清楚。**
+# Bela Motion · 动效库
 
-297 个可预览、可调参的动效 Demo，覆盖文字、图片、布局、控件与数据。
+**297 个动效，30 个分类。看中哪一个，就把它的动作和节奏讲给 AI。**
 
-[**打开在线动效库 ↗**](https://belalee-ai.github.io/bela-motion/)　·　[动态画廊](docs/GALLERY.md)　·　[完整目录](CATALOG.md)　·　[本地运行](docs/GETTING-STARTED.md)
-
-[![原创代码 MIT](docs/images/badge-code.svg)](LICENSE) [![297 个 Demo、30 个分类](docs/images/badge-catalog.svg)](CATALOG.md) [![打开在线体验](docs/images/badge-preview.svg)](https://belalee-ai.github.io/bela-motion/)
-
-[![Bela Motion 动态总览：乱码解码、充气艺术字、轨迹弹球、钟摆字形、排名竞速和径向频谱](docs/previews/showcase.gif)](https://belalee-ai.github.io/bela-motion/)
-
-*上面会动。六个真实组件的循环预览，点击进入在线版亲手操作。*
+[**打开动效库 ↗**](https://motion-demo.belaleeai.com/)　·　[动态画廊](docs/GALLERY.md)　·　[按编号查组件](CATALOG.md)　·　[本地渲染](docs/GETTING-STARTED.md)
 
 </div>
 
-Bela Motion 把“我想要那种感觉”变成可以指给别人看的动作。做网页、产品原型或视频时，先选一个效果，调整到合适的节奏，再复制编号和提示词；需要精确实现时，可以继续使用仓库中的 React / Remotion 组件。
+做视频时，我经常卡在一句话上。想让字幕弹一下，可交给 AI 之后，整行字都在蹦。我想要的其实是**每个字晚一点点跟上来，轻轻越过基线，再落稳**。
 
-## 先挑一种动作
+所以我把动作做成了一张张能动的卡片。试试在[在线版](https://motion-demo.belaleeai.com/)搜索 `011`，改成自己的标题，调好速度，再点「复制提示词」。
 
-首页总览的六种动效各展示一次。下面再看六种不同的动作。
+[![动效实录。乱码解码、充气艺术字、轨迹弹球、钟摆字形、排名竞速和径向频谱循环播放](https://cdn.belaleeai.com/bela-motion/docs/previews/showcase.gif)](https://motion-demo.belaleeai.com/)
 
-| 缩写与释义 | 反向字带 |
-| --- | --- |
-| [![046 缩写展开与释义：字母放大重排，解释词沿对应字母展开](docs/previews/monogram.gif)](https://belalee-ai.github.io/bela-motion/) | [![047 反向字带：上下文字反向运动，连续切换字形](docs/previews/bands.gif)](https://belalee-ai.github.io/bela-motion/) |
-| **046 · 缩写展开与释义** — 字母放大重排，释义逐字展开。 | **047 · 反向字带** — 上下反向运动，连续切换字形。 |
+## 给下条视频挑一个动作
 
-| 立体几何 | 图表关系 |
-| --- | --- |
-| [![125 立方错层：等距立方块错拍升降，形成流动的立体阶梯](docs/previews/cube-layers.gif)](https://belalee-ai.github.io/bela-motion/) | [![155 流量汇聚：蓝色流带按来源和去向逐条绘出](docs/previews/sankey.gif)](https://belalee-ai.github.io/bela-motion/) |
-| **125 · 立方错层** — 立方块错拍升降，顶面与侧面连续相接。 | **155 · 流量汇聚** — 带宽与流量对应，节点与流带共同出现。 |
+| **开场引出新概念** | **让片头跟着节奏走** |
+| :--- | :--- |
+| [![046 缩写展开与释义](https://cdn.belaleeai.com/bela-motion/docs/previews/monogram.gif)](https://motion-demo.belaleeai.com/) | [![047 反向字带](https://cdn.belaleeai.com/bela-motion/docs/previews/bands.gif)](https://motion-demo.belaleeai.com/) |
+| `046` 缩写展开，解释词沿对应字母显现。 | `047` 两条字带反向滚动，切换字形。 |
+| [![125 立方错层](https://cdn.belaleeai.com/bela-motion/docs/previews/cube-layers.gif)](https://motion-demo.belaleeai.com/) | [![155 流量汇聚](https://cdn.belaleeai.com/bela-motion/docs/previews/sankey.gif)](https://motion-demo.belaleeai.com/) |
+| `125` 讲模型分层时，用立方块错拍升降。 | `155` 讲用户来源时，用带宽表示流量。 |
+| [![278 滚动声谱](https://cdn.belaleeai.com/bela-motion/docs/previews/spectrogram.gif)](https://motion-demo.belaleeai.com/) | [![279 节拍轨道](https://cdn.belaleeai.com/bela-motion/docs/previews/beat-track.gif)](https://motion-demo.belaleeai.com/) |
+| `278` 让旁白有画面，声谱沿时间轴滚动。 | `279` 对齐剪辑点，拍点经过游标时亮起。 |
 
-| 滚动声谱 | 节拍轨道 |
-| --- | --- |
-| [![278 滚动声谱：频带矩阵连续滚动，游标标记播放位置](docs/previews/spectrogram.gif)](https://belalee-ai.github.io/bela-motion/) | [![279 节拍轨道：拍点沿时间轴移动，当前节拍点亮](docs/previews/beat-track.gif)](https://belalee-ai.github.io/bela-motion/) |
-| **278 · 滚动声谱** — 强弱变化形成滚动矩阵，游标保留播放位置。 | **279 · 节拍轨道** — 拍点沿时间轴移动，当前节拍点亮。 |
+这里的动图由组件逐帧渲染，静音循环。到[动态画廊](docs/GALLERY.md)还可以看 13 个不同的例子。配色、参数与编号见[预览清单](docs/previews/manifest.json)。
 
-**[继续看动态画廊：另外 13 个文字、图形、交互与图表循环 →](docs/GALLERY.md)**
+## 试一次，从预览到提示词
 
-本次展示共选 **25 个不同编号**：总览 6 个、首页卡片 6 个、画廊 13 个，三处互不重复，不含图片展示动效。配色采用现有组件参数，设置记录在 [预览清单](docs/previews/manifest.json)。网站默认配色可能不同，动作机制一致。
+[![在线实拍 · 048 图片开窗和 049 叠片轮播并排预览](docs/images/live-gallery.jpg)](https://motion-demo.belaleeai.com/)
 
-GIF 由当前组件真实渲染，保留原有运动节奏；为了适合 GitHub 阅读，缩小为 20fps、静音循环展示。真实交互、音效与完整预览请[打开在线版](https://belalee-ai.github.io/bela-motion/)，搜索图中的固定编号。静态截图另用于说明操作入口。
+1. **找动作**　按用途筛选，或直接输入 `053` 看「便当格展开」。有「亲手试试」的卡片可以切换到交互模式。
+2. **调节奏**　打开「调整参数」，试试自己的文字、字体、配色和速度。想听反馈，点标题边的「音效」。默认静音，同一时间只试听一张卡。
+3. **讲清需求**　复制出来的是编号、名称和动作说明。把画面内容和时长补上，就能发给 AI 助手或剪辑师。
 
-## 看 → 调 → 用
+> 请参考 Bela Motion 的 053「便当格展开」，为我的 AI 周报做一段 4 秒片头。点开中间那格，折线从左往右画，旁边的数字跟着增长，进度条同步走到 80%。停半秒，让观众看清数据，再收回网格。保留原来的字体和配色。
 
-| 第一步：找到动作 | 第二步：调到合适 | 第三步：带走表达 |
-| --- | --- | --- |
-| 按分区或动作分类筛选，也能搜索编号、名称或动作描述。 | 打开“调整参数”，修改该效果支持的文字、字体、配色、速度、图片或数据。带交互的卡片可切到“亲手试试”。 | 点“复制提示词”，拿到固定编号、名称和简短动作说明。需要源码时，在完整目录中找对应组件。 |
-
-例如，把这段发给 AI 助手或同事：
-
-> 参考 Bela Motion 的 **053 · 便当格展开**：主内容格展开时，
-> 折线逐点生长，数字累加，百分比与进度同步变化；
-> 完成后平稳收回网格。沿用我的配色和内容。
-
-提示词用于描述动作。不同生成平台的结果会有差异；要精确复现，请使用对应组件与参数。网页预览与 Remotion 自动演示共用帧驱动逻辑，视频在本地渲染。
-
-### 三个顺手的小功能
-
-**音效**　每张卡片可以选择音色、调节音量和试听，默认关闭，同一时间只开启一张卡片。
-
-**复制提示词**　点击后出现“已复制 ✓”，复制的是编号、名称与短动作说明，方便继续补充自己的内容。
-
-**预览设置**　边看边调整文字、字体、配色、速度；部分效果还支持换图、数据和不同动作版本。可调项目依具体效果而定。
+想逐帧控制结果，可以直接用 [React / Remotion 组件](src/) 和相同的参数。[复用与视频导出指南 →](docs/GETTING-STARTED.md)
 
 <details>
-<summary><strong>展开操作图解：音效、复制提示词、预览设置</strong></summary>
+<summary><strong>展开操作截图 · 参数、音效和复制按钮</strong></summary>
 
-#### 选择音效
+[![在线实拍 · 同一句话分别用逐词出现和模糊上推](docs/images/live-type.jpg)](https://motion-demo.belaleeai.com/)
 
-点卡片标题旁的“音效”，选择音色、调节音量，再点“试听音色”。
+![预览设置中的文字、字体、配色、速度与强度](docs/images/settings.png)
 
-![音效面板：推荐音色、音量与试听入口](docs/images/sound-options.png)
-
-#### 复制提示词
-
-点“复制提示词”，看到成功反馈后直接粘贴。
-
-![复制提示词后的成功反馈](docs/images/copy-prompt.png)
-
-#### 调整预览
-
-点卡片的“调整参数”，顶部面板会切到该效果支持的设置。
-
-![预览设置：文字、字体、配色、速度与强度](docs/images/settings.png)
+| 试听音色 | 复制动作说明 |
+| --- | --- |
+| ![音量和试听入口](docs/images/sound-options.png) | ![复制提示词后的反馈](docs/images/copy-prompt.png) |
 
 </details>
 
-## 两种用法
+## 本地运行
 
-**直接查用**　[打开网站](https://belalee-ai.github.io/bela-motion/)，无需注册或安装。选动作、调参数、复制提示词，适合原型沟通、网页开发、视频分镜与剪辑参考。
-
-**放进自己的项目**　克隆源码后，可以修改组件、替换自己的素材，或通过 Remotion 导出视频。安装、定制与导出步骤见[使用指南](docs/GETTING-STARTED.md)。
+在线版不需要账号或 API Key。想改组件或本地渲染视频，准备 Node.js 22.12+ 和 npm。
 
 ```bash
 git clone https://github.com/belalee-ai/bela-motion.git
@@ -101,33 +65,20 @@ npm ci
 npm run dev -- --port 3108
 ```
 
-需要 Node.js 22.12+ 和 npm，本项目实测 Node.js 24。也可以直接把这句话发给有终端权限的 AI 助手：
+打开 [本地动效库](http://127.0.0.1:3108/)。网页预览使用 CDN 上的字体和示例图。需要本地渲染时运行 `npm run assets:restore` 下载资源，接着运行 `npm run studio`。发布到 Cloudflare 时使用 `npm run build` 及 `npx wrangler@4 deploy`，配置见 [wrangler.toml](wrangler.toml)。
 
-> 请阅读 https://github.com/belalee-ai/bela-motion 的 README，
-> 在新目录安装并启动项目，帮我找到适合当前需求的动效。
-> 修改时沿用原有编号和动作机制。
+<details>
+<summary><strong>更新记录、复用范围与许可</strong></summary>
 
-这是 React / Remotion 应用。前 30 种基础文字另有 ChatCut 载荷生成器，后续 Demo 未全部验证 ChatCut 接入；不会安装成在 Agent 中自动生效的 Skill。
+最近加入 `295` 滚动显隐导航、`296` 图表区间缩放、`297` 图例筛选重组。维护安排为每 5 天检查一次，先核对来源和许可，再对照已有动作，检查预览、交互和渲染。克隆项目不会创建定时任务。
 
-## 持续补充，也持续修整
+- [更新记录](docs/intake/UPDATES.md) · [维护安排](docs/intake/UPDATE-POLICY.md) · [工作流](docs/intake/WORKFLOW.md) · [发布检查](docs/RELEASE-CHECK.md)
+- 支持系统的「减少动态效果」。不同卡片的可调参数不同，图片和音频替换在浏览器本地读取。语音、人机验证及系统交互为界面演示。
+- 前 30 种基础文字另有 ChatCut 载荷生成器。其他 Demo 的 ChatCut 接入尚未逐一验证。
+- 自有代码和文档采用 [MIT 许可](LICENSE)。字体、照片、Remotion 等保留各自许可，详见[素材来源](docs/LICENSING.md)和[第三方说明](THIRD-PARTY-NOTICES.md)。
 
-当前 **297 项、30 个动作分类**，每类至少 8 项。[查看 001–297 完整目录](CATALOG.md)。
+</details>
 
-- **每 5 天检查一次**，北京时间 10:00；每批不限数量，也没有最低新增数。
-- 先查原始来源与许可，对照全库去重；相同动作只换颜色或图片不算新增。
-- 逐项操作真实预览、检查完整运动与渲染，通过后自动发布到 GitHub 和网站。
-- 来源、工具或检查不满足条件时保留候选；不会为了更新而凑数量。
+---
 
-最近补充：**295 滚动显隐导航 / 296 图表区间缩放 / 297 图例筛选重组**。[更新与验证记录](docs/intake/UPDATES.md) · [持续更新安排](docs/intake/UPDATE-POLICY.md) · [维护工作流](docs/intake/WORKFLOW.md)
-
-定时补充由维护者的 Codex App 执行，需要本地环境和网络可用。克隆本仓库不会自动创建任务，也不会自动写入你的 GitHub。
-
-## 使用边界与许可
-
-- GIF 是静音展示副本；在线卡片支持的音效需主动开启。图片、音频替换在浏览器本地读取。
-- 语音、人机验证和苹果交互是样式演示，不连接真实录音、验证码服务或系统设置。
-- 支持系统“减少动态效果”；完整可调范围以具体卡片为准。
-- 自有代码和文档按 [MIT](LICENSE) 提供；字体、摄影与 Remotion 等依赖遵循各自许可，见[许可与素材](docs/LICENSING.md)。
-- 实测范围见[发布检查](docs/RELEASE-CHECK.md)，未声称所有浏览器、设备、参数组合或 Agent 都已完整实测。
-
-发现裁切、卡顿或动作不明显，欢迎[提交 Issue](https://github.com/belalee-ai/bela-motion/issues)，附上 **编号、浏览器和复现步骤**。推荐新动作时，尽量附原作者 Demo 与素材来源。
+[李贝拉Bela](https://github.com/belalee-ai) 制作　·　[在线动效库](https://motion-demo.belaleeai.com/)　·　[反馈问题或推荐动作](https://github.com/belalee-ai/bela-motion/issues)

@@ -26,7 +26,8 @@ import {ParallaxScene} from './ParallaxScene';
 import {DataScene} from './DataScenes';
 import {isDataDemo} from './demos/data-motion.js';
 import {NativeScene,contentKeys,type NativeControls} from './NativeScenes';
-import {AbsoluteFill,Img,staticFile,useCurrentFrame,useVideoConfig} from 'remotion';
+import {mediaUrl} from './media';
+import {AbsoluteFill,Img,useCurrentFrame,useVideoConfig} from 'remotion';
 import {demoById,demoDefaults,demoState,mix,clamp} from './demos/catalog.js';
 import {cue,mod} from './demos/motion.js';
 import {revealPhotoState,loopFocus} from './demos/image-motion.js';
@@ -37,7 +38,7 @@ const box:React.CSSProperties={position:'absolute',overflow:'hidden'};
 const themes=['#bad1d7','#eed0b7','#dce4d2','#d6c9dc','#e6c7be','#ccd8c1'];
 export const DemoMotion:React.FC<DemoProps>=props=>{
  const p={...demoDefaults(props.demo),...props},meta=demoById(p.demo)!,frame=useCurrentFrame(),{fps}=useVideoConfig(),s=demoState(p,frame,fps),z=p.strength??1;
- const image=(i:number,style:React.CSSProperties={})=>{const src=p.images?.[mod(i,p.images.length)]||demoDefaults(p.demo).images[mod(i,3)];return <Img src={src.startsWith('/')?staticFile(src.slice(1)):src} draggable={false} style={{width:'100%',height:'100%',objectFit:p.fit,display:'block',...style}}/>;};
+ const image=(i:number,style:React.CSSProperties={})=>{const src=p.images?.[mod(i,p.images.length)]||demoDefaults(p.demo).images[mod(i,3)];return <Img src={mediaUrl(src)} crossOrigin={src.startsWith('/demo-photos/')?'anonymous':undefined} draggable={false} style={{width:'100%',height:'100%',objectFit:p.fit,display:'block',...style}}/>;};
  const label=(text:string,x:number,y:number,size=18,style:React.CSSProperties={})=><div style={{position:'absolute',left:x,top:y,fontSize:size,lineHeight:1.15,...style}}>{text}</div>;
  const panel=(i:number,x:number,y:number,w:number,h:number,style:React.CSSProperties={},content?:React.ReactNode)=><div key={i} data-tile={i} style={{...box,left:0,top:0,width:w,height:h,transform:`translate3d(${x}px,${y}px,0)`,borderRadius:14,background:themes[mod(i,6)],...style}}>{content??image(i)}</div>;
  const autoCursor=(x=s.x*800,y=s.y*500,opacity=s.gain,press=0)=><div style={{position:'absolute',left:0,top:0,transform:`translate3d(${x}px,${y}px,0)`,opacity,zIndex:40,pointerEvents:'none'}}>{press>.01&&<span style={{position:'absolute',left:-20,top:-20,width:40,height:40,border:'2px solid #1b2928',borderRadius:'50%',opacity:press,transform:`scale(${1+(1-press)*.4})`}}/>}<svg width="30" height="36" viewBox="0 0 30 36" style={{filter:'drop-shadow(0px 2px 2px #0004)',transform:`scale(${1-press*.14})`}}><path d="M3 2L24 22L14 23L10 32Z" fill="#fafbf8" stroke="#202922" strokeWidth="1.8" strokeLinejoin="round"/></svg></div>;

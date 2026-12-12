@@ -1,4 +1,4 @@
-import {staticFile} from 'remotion';
+import {mediaUrl} from './media';
 
 export const FONT_OPTIONS=[
  {family:'Noto Sans SC',label:'现代黑体',file:'NotoSansSC.ttf',weight:'100 900'},
@@ -16,7 +16,7 @@ export const loadPreviewFonts=(family:string='Noto Sans SC'):Promise<void>=>{
  const cached=pending.get(family);
  if(cached)return cached;
  const task=(async()=>{
-  const face=new FontFace(option.family,`url(${staticFile('fonts/'+option.file)})`,{weight:option.weight});
+  const face=new FontFace(option.family,`url(${mediaUrl('/fonts/'+option.file)})`,{weight:option.weight});
   await face.load();document.fonts.add(face);
  })().catch(error=>{pending.delete(family);throw error;});
  pending.set(family,task);return task;

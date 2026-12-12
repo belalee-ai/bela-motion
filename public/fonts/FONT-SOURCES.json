@@ -1,5 +1,5 @@
 {
-  "date": "2026-10-15",
+  "date": "2026-12-12",
   "fonts": [
     {
       "file": "ChillRoundF.ttf",
@@ -44,6 +44,26 @@
       "license": "SmileySans-OFL.txt",
       "bytes": 2629764,
       "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4"
+    },
+    {
+      "file": "NotoSansSC.ttf",
+      "name": "Noto Sans SC",
+      "family": "Noto Sans SC",
+      "version": "2.004-H2",
+      "project": "https://github.com/google/fonts/tree/main/ofl/notosanssc",
+      "license": "NotoSansSC-OFL.txt",
+      "bytes": 17772300,
+      "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+    },
+    {
+      "file": "NotoSerifSC.ttf",
+      "name": "Noto Serif SC",
+      "family": "Noto Serif SC",
+      "version": "2.003-H1",
+      "project": "https://github.com/google/fonts/tree/main/ofl/notoserifsc",
+      "license": "NotoSerifSC-OFL.txt",
+      "bytes": 25125512,
+      "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9"
     }
   ]
 }

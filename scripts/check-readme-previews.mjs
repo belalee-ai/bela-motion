@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import {CDN_ROOT} from '../src/media.js';
 
 const manifest=JSON.parse(fs.readFileSync('docs/previews/manifest.json','utf8'));
 const byFile=new Map(manifest.previews.map(p=>[p.file,p]));
@@ -13,7 +14,7 @@ for(const [file,key] of [['README.md','readme'],['docs/GALLERY.md','gallery']]){
   const url=match[1].split(/[?#]/)[0];
   if(!url.includes('previews/'))continue;
   const media=path.basename(url);
-  if(!fs.existsSync(path.resolve(path.dirname(file),url)))throw Error(`Missing media ${file}: ${url}`);
+  if(url!==CDN_ROOT+'docs/previews/'+media)throw Error(`Unexpected preview URL in ${file}: ${url}`);
   if(media===manifest.overview.file){for(const code of manifest.overview.codes){if(!manifest.previews.some(p=>p.code===code))throw Error('Unknown hero ID '+code);add(code,file+' overview');counts.hero++;}continue;}
   const preview=byFile.get(media);if(!preview)throw Error(`Unlisted media ${media}`);
   add(preview.code,file+' '+media);counts[key]++;
