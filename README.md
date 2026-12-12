@@ -65,7 +65,7 @@ npm ci
 npm run dev -- --port 3108
 ```
 
-打开 [本地动效库](http://127.0.0.1:3108/)。网页预览使用 CDN 上的字体和示例图。需要本地渲染时运行 `npm run assets:restore` 下载资源，接着运行 `npm run studio`。发布到 Cloudflare 时使用 `npm run build` 及 `npx wrangler@4 deploy`，配置见 [wrangler.toml](wrangler.toml)。
+打开 [本地动效库](http://127.0.0.1:3108/)。网页预览使用 CDN 上的字体和示例图。需要本地渲染时运行 `npm run assets:restore` 下载资源，接着运行 `npm run studio`。本仓库的 `main` 分支由 Cloudflare 自动构建并发布，详见[更新与部署](docs/GETTING-STARTED.md#更新与部署)。
 
 <details>
 <summary><strong>更新记录、复用范围与许可</strong></summary>

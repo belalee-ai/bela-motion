@@ -27,7 +27,7 @@ node scripts/catalog-intake.mjs --file /absolute/path/new-candidates.json
 5. **制作组件**：沿用 `src/` 现有目录与注册入口，保留已确认动效。自动演示状态由 frame/fps 计算，交互与自动演示共享绘制逻辑。图片按需使用，不用图片代替按钮、输入、开关或数据；不引入私人照片。
 6. **标识与参数**：追加下一个未使用的编号，旧编号不变。补名称、英文名、别名、一句短提示词、分类、触发、来源和实现方式；网页、Remotion、ChatCut 的验证状态分别记录。
 7. **验收后收录**：逐个检查完整真实预览、移动尺寸、减少动态效果、首尾、裁切、遮挡、长文字、参数和交互打断；看对应真实渲染帧。需要证明播放节奏时看实际连续播放，静帧不够。数据图检查零值、总计、比例与排名身份；通过后才计入正式数量。
-8. **发布与交付**：更新 README、CATALOG、来源和必要截图/介绍图，按授权自动提交本轮必要改动并推送。等待 Pages 完成、打开线上对应词条回读。未确认上线时不得报告已发布。与个人剪辑工程的接入仍需单独任务。
+8. **发布与交付**：更新 README、CATALOG、来源和必要截图/介绍图，按授权自动提交本轮必要改动并推送。等待 Cloudflare 构建和发布成功，打开[正式站](https://motion-demo.belaleeai.com/)核对对应词条。未确认上线时不得报告已发布。与个人剪辑工程的接入仍需单独任务。
 
 ## 候选状态
 
@@ -64,7 +64,7 @@ node scripts/refresh-project-intro.mjs
 
 已有入口包括 `check-motion.mjs`、`check-studies.mjs`、`check-data.mjs`、`check-expansion.mjs`、`check-batch.mjs`、`check-verification.mjs`、`check-voice-ui.mjs`、`check-coverage-quality.mjs`、`check-original-quality.mjs`；按变更范围选用。阶段渲染脚本也按对应模块选择，不能把旧脚本的覆盖范围当成新增项已验证。
 
-发布前保留本轮验证记录，提交前检查差异和素材范围。公开文档不包含私人路径或个人素材；`proof/` 为本地检查目录，必要的公开验证摘要另写入 docs。网站发布仍由现有 GitHub Actions → GitHub Pages 执行；Codex 定时任务负责发现、制作、验收和触发这条发布链。
+发布前保留本轮验证记录，提交前检查差异和素材范围。公开文档不包含私人路径或个人素材；`proof/` 为本地检查目录，必要的公开验证摘要另写入 docs。合入 `main` 后由 Cloudflare Workers Builds 发布正式站。原 GitHub Pages 流程继续发布兼容版本。
 
 ## GitHub 动态展示的维护
 

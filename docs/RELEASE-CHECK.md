@@ -4,7 +4,7 @@
 
 [在线动效库](https://motion-demo.belaleeai.com/) 使用 Cloudflare Workers 静态资源。137 个线上文件与构建结果逐一比对通过。已在浏览器预览「图片与图形」，检索 053「便当格展开」，将速度从 1 改成 1.1 再恢复。字体、示例图和预览动图由 [CDN](https://cdn.belaleeai.com/bela-motion/docs/previews/showcase.gif) 提供。
 
-已有 GitHub Pages 流程继续发布兼容版本。更新自定义域名需单独执行 `npm run build` 和 `npx wrangler@4 deploy`。
+自定义域名由 Cloudflare Workers Builds 跟随 `main` 自动发布，检查步骤见[更新与部署](GETTING-STARTED.md#更新与部署)。原 GitHub Pages 流程继续独立发布兼容版本。
 
 ## 首次公开发布检查
 

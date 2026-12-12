@@ -85,14 +85,17 @@ node scripts/chatcut-payload.mjs --effect 008 \
 
 ## 更新与部署
 
-正式网站使用 Cloudflare Workers 静态资源托管。根目录的 `wrangler.toml` 指向 `dist/`，只发布网站构建结果。运行以下命令检查正式站的根路径构建。
+推送或合并到本仓库的 `main` 后，Cloudflare Workers Builds 在仓库根目录依次执行以下检查和构建。全部通过后，Wrangler 按 [wrangler.toml](../wrangler.toml) 把 `dist/` 发布到[正式站](https://motion-demo.belaleeai.com/)。其他分支不触发预览构建。
 
 ```bash
+npm run check
 npm run build
 node scripts/check-web-build.mjs
 ```
 
-[原 GitHub Pages 地址](https://belalee-ai.github.io/bela-motion/) 保留作兼容入口，由已有的 GitHub Actions 工作流构建。
+查看 GitHub 最新提交旁的 Cloudflare 检查，成功后打开正式站，搜索本次改过的编号并试调参数。新增 CDN 素材需要在提交前单独上传。只有需要手动补发时，才在通过上述检查后运行 `npx wrangler@4 deploy`。
+
+[原 GitHub Pages 地址](https://belalee-ai.github.io/bela-motion/) 保留作兼容入口，由已有的 GitHub Actions 工作流独立构建。两处发布状态分别查看。
 
 ```bash
 # 本地预览生产构建（保持与 Pages 相同的路径）
